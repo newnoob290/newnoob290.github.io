@@ -473,3 +473,4 @@ body.c-moss{--accent:var(--moss)}
 .reflectbox .rtags{font-family:var(--ui);font-size:14pt;font-weight:600;color:var(--accent)}
 .reflectbox .rtags .aiflag{font-size:12pt;margin-left:0}
 .reflectbox .rdoc{margin:1.1rem 0 0}
+.reflectbox .rframe{display:block;width:100%;height:520px;margin-top:1rem;border:1px solid var(--rule);border-radius:6px;background:#fff}
