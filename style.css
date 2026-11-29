@@ -460,3 +460,16 @@ body.c-moss{--accent:var(--moss)}
 .tabwrap>.dropdown a.aitab .aiflag{text-decoration:none;color:#fff}
 .tabwrap>.dropdown a.aitab:hover,.tabwrap>.dropdown a.aitab:focus-visible{background:#F9D6D6;color:#C81E1E}
 .gwlink.aitab a{color:#C81E1E;text-decoration:line-through}
+
+/* ---------- MP2 reflection box (first thing on each MP2 tab) ---------- */
+.reflect{margin-top:clamp(1.5rem,4vw,2.5rem)}
+.reflectbox{
+  border:1px solid var(--rule);border-left:5px solid var(--accent);border-radius:8px;
+  background:var(--leaf);padding:clamp(1.2rem,3vw,1.8rem) clamp(1.2rem,3.5vw,2rem);
+}
+.reflectbox .rlabel{font-family:var(--ui);font-size:14pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 .8rem}
+.reflectbox p,.reflectbox li{font-family:var(--book);font-size:15pt;line-height:1.55;margin:0 0 .9rem;color:var(--ink)}
+.reflectbox ul{margin:0 0 .9rem;padding-left:1.3rem}
+.reflectbox .rtags{font-family:var(--ui);font-size:14pt;font-weight:600;color:var(--accent)}
+.reflectbox .rtags .aiflag{font-size:12pt;margin-left:0}
+.reflectbox .rdoc{margin:1.1rem 0 0}
