@@ -114,13 +114,29 @@ window.ENC_BOOKS = [
   /* the hover menu under "Major Project 1" */
   var menu = document.querySelector("[data-books-menu]");
   if (menu) {
-    var html = '<a href="project1.html">All of it<span>The shelf</span></a>' +
-               '<a href="https://docs.google.com/document/d/1u2y9YvxRmU-bmETA-_uA0fbf8Q7nnBEiwyMzqH2hSYU/edit?usp=sharing" target="_blank" rel="noopener">&#9733; Graded draft with comments<span>Google Doc</span></a>';
+    var html = '<a href="project1.html">MP1 Introduction<span>How to read this tab</span></a>' +
+               '<a href="graded-draft.html">&#9733; Graded draft with comments<span>Google Doc and my reflection</span></a>' +
+               '<a href="sketching.html">Sketching Out Writing Processes<span>My sketch and handwritten reflection</span></a>';
     books.forEach(function (b) {
       html += '<a href="' + esc(b.href) + '">' + esc(b.title) +
               '<span>' + esc(b.blurb) + '</span></a>';
     });
     menu.innerHTML = html;
+  }
+
+  /* on each book's own tab: show that book's text box at the top */
+  var here = location.pathname.split("/").pop() || "index.html";
+  var me = books.filter(function (b) { return b.href === here; })[0];
+  var top = document.querySelector("header");
+  if (me && me.reflect && top) {
+    var wrap = document.createElement("div");
+    wrap.className = "wrap reflect";
+    wrap.innerHTML = '<section class="reflectbox" style="margin-bottom:1.5rem">' +
+      '<p class="rlabel">' + esc(me.title) + '</p>' +
+      '<p class="rtags">' + (me.tags || []).map(function (t) { return esc(t); }).join(' &middot; ') + '</p>' +
+      [].concat(me.reflect).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') +
+      '</section>';
+    top.parentNode.insertBefore(wrap, top.nextSibling);
   }
 
   /* the shelf on project1.html: each book with its text box beside it */
