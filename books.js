@@ -79,6 +79,13 @@ window.ENC_BOOKS = [
     desc:   "What I personally hope to get out of this project, written before the drafting started.",
     accent: "teal",
     tags:   ["Multiple Literacies & Goal Setting", "Writing Processes & Adaptation"],
+    sections: [
+      ["What it is", "My three non-grade goals for Major Project 1: one as a writer, one at UCF, and one about rhetoric. I set them before I started drafting, so I could check later if I met them."],
+      ["Multiple Literacies & Goal Setting", "Setting these goals gave me a reason to care about the project beyond the grade. I met all three: I used peer feedback, I met Huy, and I learned to ask who put something somewhere, and why."],
+      ["Writing Processes & Adaptation", "My goals worked as a guide, not a fixed plan, so they helped me stay flexible. My UCF goal kept me open to talking with Huy on a day when I was rushed."],
+      ["Revision", "My writing goal made me open to feedback, even when I was skeptical of it. When Yoahn said my first claim had two claims in it, I reread my paper instead of brushing it off, and I split the claim in two."],
+      ["Why it matters for my future", "Setting my own goals keeps me focused on what I actually want to get out of something, not just the grade or the reward. I can use that anywhere, from school to the gym to a job."]
+    ],
     reflect: ["These are my three non-grade goals, written before I started drafting. As a writer, I wanted to let other people read my work and learn from their feedback. At UCF, I wanted to meet people from different backgrounds. About rhetoric, I wanted to see how rhetors shape what I do and think. Setting these goals was useful because it gave me a reason to care about the project beyond the grade. I met all three: I used peer feedback, I met Huy, and I learned to ask who put something somewhere, and why.", "My goals worked as a guide, not a fixed plan, so they helped me stay flexible. My writing goal made me open to feedback, even when I was skeptical of it. My UCF goal kept me open to talking with Huy on a day when I was rushed. In class I also named a goal to become more independent. This project helped with that too, because I chose where to go, when to train, and where to write."]
   },
   {
