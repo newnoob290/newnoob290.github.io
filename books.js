@@ -34,6 +34,12 @@ window.ENC_BOOKS = [
     desc:   "Rhetoric in my family’s kitchen: kairos in my mom’s cooking, and identification at the table.",
     accent: "rust",
     tags:   ["Variation across Contexts", "Multiple Literacies & Goal Setting"],
+    sections: [
+      ["What it is", "Practice homework for MP1. We picked two rhetorical principles in a nearby space, answered questions about each one, and took photos as evidence. I chose my family’s kitchen, with kairos in my mom’s cooking days and identification at the kitchen table. Then I wrote about how the space shapes the way I use and enjoy it."],
+      ["Multiple Literacies & Goal Setting", "My family speaks English and Spanish, and we eat a mix of Hispanic and Asian food. Both cultures show up at our table, so reading this space meant reading more than one language and more than one culture at once. Finding identification in my own chair at the table showed me that a space can tell me who I am without saying a word."],
+      ["Writing Processes & Adaptation", "This was my first try at kairos and identification, in a space I already know well. Doing this small homework first prepared me to see the spaces around me more deeply. When I started MP1, I already knew how to look for kairos and the other principles, so finding them at the RWC was easier."],
+      ["Why it matters for my future", "Practicing small things first will help me start big projects. Instead of jumping straight into something huge, I can learn the small steps and the fundamentals first, and then grow from there. That is how I want to approach engineering projects too."]
+    ],
     reflect: "This was my homework on rhetoric in my family’s kitchen. It was my first try at kairos and identification, in a space I already know well. My family is Chinese, and a lot of us live in Panama, so my mom cooks Chinese and Hispanic food, and both cultures show up at our table. Finding kairos in her cooking days, and identification in my own chair at the table, made it easier to find the same principles at the RWC later. The kitchen showed me that rhetoric works in a family space, not only in a big public building."
   },
   {
