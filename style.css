@@ -290,7 +290,7 @@ body{
 .flat h2:first-of-type{margin-top:0}
 .flat p{max-width:var(--measure);margin:0 0 1rem}
 .flat .flat-label{
-  font-size:.85rem;font-weight:600;letter-spacing:.12em;
+  font-family:var(--ui);font-size:1.05rem;font-weight:700;letter-spacing:.1em;line-height:1.6;
   text-transform:uppercase;color:var(--accent);margin:0 0 .35rem;
 }
 
@@ -442,12 +442,27 @@ body.c-moss{--accent:var(--moss)}
   border:1px solid var(--rule);border-left:5px solid var(--accent);border-radius:8px;
   background:var(--leaf);padding:clamp(1.2rem,3vw,1.8rem) clamp(1.2rem,3.5vw,2rem);
 }
-.reflectbox .rlabel{font-family:var(--ui);font-size:14pt;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 .8rem}
-.reflectbox p,.reflectbox li{font-family:var(--book);font-size:15pt;line-height:1.55;margin:0 0 .9rem;color:var(--ink)}
+.reflectbox p,.reflectbox li{margin:0 0 .9rem}
 .reflectbox ul{margin:0 0 .9rem;padding-left:1.3rem}
-.reflectbox .rtags{font-family:var(--ui);font-size:14pt;font-weight:600;color:var(--accent)}
 .reflectbox .rdoc{margin:0 0 .8rem}
 .reflectbox .rframe{display:block;width:100%;height:520px;margin:0 0 1.4rem;border:1px solid var(--rule);border-radius:6px;background:#fff}
+
+/* ---------- text boxes: ONE heading, body and outcome-tag style on every page ----------
+   Reference: the reflection box on good-writing.html. Page <style> blocks and inline
+   styles must not set fonts inside .textbox / .reflectbox; they only set layout. */
+.textbox h2,.textbox h3,.textbox .boxlabel,
+.reflectbox h2,.reflectbox h3,.reflectbox .rlabel{
+  font-family:var(--ui);font-size:1.05rem;font-weight:700;letter-spacing:.1em;
+  line-height:1.6;text-transform:uppercase;color:var(--accent);margin:0 0 .85rem;
+}
+.textbox > h3:not(:first-child),.reflectbox > h3:not(:first-child){margin-top:1.75rem}
+.textbox p,.textbox li,.reflectbox p,.reflectbox li{
+  font-family:var(--ui);font-size:1.35rem;font-weight:400;line-height:1.6;
+  letter-spacing:normal;text-transform:none;color:var(--ink);
+}
+.textbox .tags,.reflectbox .tags,.reflectbox .rtags{
+  font-family:var(--ui);font-size:14pt;font-weight:700;line-height:1.4;color:var(--accent);
+}
 
 /* ---------- compact home header ---------- */
 .homehead{padding-block:clamp(1.75rem,4vw,2.5rem) clamp(1.25rem,3vw,1.75rem)}
