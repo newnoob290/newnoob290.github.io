@@ -109,6 +109,12 @@ window.ENC_BOOKS = [
     desc:   "The draft I brought to the first peer review: my kairos claim and three paragraphs of evidence with Downs.",
     accent: "moss",
     tags:   ["Multiple Literacies & Goal Setting", "Decision Making & Production", "Revision"],
+    sections: [
+      ["What it is", "The printed draft of MP1 I brought to our first peer review on 29 September, titled “How Kairos Shapes My Sense of Belonging at the RWC.” No technology was allowed in class, so my classmates read it on paper and gave me feedback."],
+      ["Revision", "Before peer review, I felt good about this draft, and I thought my claim was clear. Hearing that it had two claims hiding in it surprised me. Looking back, my first claim mixed two ideas: the familiar layout of the gym and the timing of the crowd. I did not see that until someone else read it."],
+      ["Writing Processes & Adaptation", "Printing my draft and getting feedback on paper was a different step in my process. My classmates could only react to what was on the page, not to what I meant in my head. That is what made the problem with my claim show up."],
+      ["Why it matters for my future", "What is clear in my head is not always clear on the page. Before I hand in something important, in school or anywhere else, I should let someone else read it first."]
+    ],
     reflect: ["This is the printed draft I brought to the first peer review on 29 September. No technology was allowed in class, so I printed it, and my classmates read it on paper. Looking back, my first claim mixed two ideas: the familiar layout of the gym and the timing of the crowd. I did not see that until someone else read it.", "Before peer review, I felt good about this draft. It was titled \u201cHow Kairos Shapes My Sense of Belonging at the RWC,\u201d and I thought my claim was clear. Hearing that it had two claims hiding in it surprised me. It showed me that what is clear in my head is not always clear on the page."]
   },
   {
