@@ -138,6 +138,11 @@ window.ENC_BOOKS = [
     desc:   "Drafting second claim for MP1: my kairos claim with evidence and Downs, and the “So What?” section.",
     accent: "slate",
     tags:   ["Decision Making & Production", "Variation across Contexts", "Writing Processes & Adaptation"],
+    sections: [
+      ["What it is", "My draft of the second claim for MP1, on kairos, with the “So What?” section that explains why my claims matter."],
+      ["Writing Processes & Adaptation", "At first my claim was only “crowds are bad,” and at that point I was frustrated with the RWC. Then I saw that I met Huy in the same crowded hour as my worst workout. I became more curious than annoyed, and the claim turned into kairos going both ways. This is where my ideas changed the most while drafting. I changed my mind because my evidence did not fit my first plan, and choosing Huy’s story on purpose made my argument stronger and more honest."],
+      ["Why it matters for my future", "Something that frustrates me at first can turn out to have a good side if I look at it again. When my plan does not fit what actually happened, I can change the plan instead of forcing it."]
+    ],
     reflect: ["This is my second claim, on kairos, with the \u201cSo What?\u201d section. My biggest decision was which experience to share. At first my claim was only \u201ccrowds are bad.\u201d Then I saw that I met Huy in the same crowded hour as my worst workout. Choosing that story on purpose made kairos go both ways, and it made my argument stronger and more honest.", "My feelings about this claim changed over time. It started as a complaint about a crowded gym, and at that point I was frustrated with the RWC. When I saw that I met Huy in the same hour, I became more curious than annoyed. This is where my ideas changed the most while drafting. I changed my mind because my evidence did not fit my first plan."]
   },
   {
