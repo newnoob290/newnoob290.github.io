@@ -144,15 +144,6 @@ window.ENC_BOOKS = [
       ["Why it matters for my future", "Something that frustrates me at first can turn out to have a good side if I look at it again. When my plan does not fit what actually happened, I can change the plan instead of forcing it."]
     ],
     reflect: ["This is my second claim, on kairos, with the \u201cSo What?\u201d section. My biggest decision was which experience to share. At first my claim was only \u201ccrowds are bad.\u201d Then I saw that I met Huy in the same crowded hour as my worst workout. Choosing that story on purpose made kairos go both ways, and it made my argument stronger and more honest.", "My feelings about this claim changed over time. It started as a complaint about a crowded gym, and at that point I was frustrated with the RWC. When I saw that I met Huy in the same hour, I became more curious than annoyed. This is where my ideas changed the most while drafting. I changed my mind because my evidence did not fit my first plan."]
-  },
-  {
-    href:   "tech-statement.html",
-    title:  "Technology Statement",
-    blurb:  "Tools I used for MP1",
-    desc:   "Every tool I used for Major Project 1, why I chose it, and how it shaped my thinking, with my GenAI chat log.",
-    accent: "plum",
-    tags:   ["Multiple Literacies & Goal Setting", "Writing Processes & Adaptation"],
-    reflect: ["This lists every tool I used and how it shaped my thinking. My project was multimodal: iPhone photos, AirDrop, pen and paper, a printer, Word, Reddit, and Claude. Taking photos made me look at the gym on purpose for the first time. My GenAI chat log is here too, so readers can see how I used AI to brainstorm, organize, and edit.", "Seeing all my tools in one list also showed me where I worked: in my dorm on my laptop, at the RWC with my phone, and in CB2 with pen and paper."]
   }
 ];
 
