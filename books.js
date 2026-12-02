@@ -64,6 +64,12 @@ window.ENC_BOOKS = [
     desc:   "Two question sets answered inside the RWC: kairos, and identification with the people on the floor.",
     accent: "plum",
     tags:   ["Decision Making & Production", "Variation across Contexts", "Writing Processes & Adaptation"],
+    sections: [
+      ["What it is", "My Data Collection Log for Major Project 1. After at least an hour observing the RWC, I answered two question sets inside the course’s grid: kairos and identification. For each one, I described what I saw, took photos and a selfie as evidence, made a claim about my sense of belonging, and quoted Downs."],
+      ["Writing Processes & Adaptation", "The grid made me answer one question at a time, and a lot of my final essay started here. At this stage, my plan was to write mostly about kairos. I did not plan to write about the UCF logo at all, because at first I did not focus much on how UCF is present in the RWC. My plan changed as I kept going back to the gym and finding more evidence. My first kairos claim here said timing only crowds me out. In my final draft, the same crowded hour can also help me, because that is where I met Huy."],
+      ["Multiple Literacies & Goal Setting", "Taking photos on purpose was harder than I expected. I had to think about what each photo proved, not just what it showed, and I had to blur faces and a staff name for privacy. Reading the room this way, with a camera instead of just my eyes, made me notice things I had walked past for weeks."],
+      ["Why it matters for my future", "This log taught me to do my research before I start. Instead of going head-on into something, I can collect what I need first. That gives me a base to work from and makes sure I am doing the right things before I put in the real work."]
+    ],
     reflect: ["This is my Data Collection Log, with two question sets: kairos and identification. The grid made me answer one question at a time, and a lot of my final essay started here. Taking photos on purpose was harder than I expected, because I had to blur faces and a staff name for privacy. My first kairos claim here said timing only crowds me out. If you compare it with my final draft, you can see my claim change: in the final, the same crowded hour can also help me.", "At this stage, my plan was to write mostly about kairos. I did not plan to write about the UCF logo at all, because at first I did not focus much on how UCF is present in the RWC. My plan changed as I kept going back to the gym and finding more evidence."]
   },
   {
