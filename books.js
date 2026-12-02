@@ -95,6 +95,11 @@ window.ENC_BOOKS = [
     desc:   "The first claim and its evidence, then the same claim worked through with a quote from Downs.",
     accent: "slate",
     tags:   ["Decision Making & Production", "Writing Processes & Adaptation"],
+    sections: [
+      ["What it is", "In-class drafting for MP1. Using my Data Collection Log, I drafted my first claim about the RWC with its evidence, and then worked the same ideas through with a direct quote from Downs to practice citing sources."],
+      ["Writing Processes & Adaptation", "My first claim here was that the RWC matters because it is the one building where effort does not count toward a grade. I also wrote that UCF keeps its name small in the building. Both changed later. As I kept going back, I found the logo everywhere, and my claims became the logo and the timing of the crowd. I did not write MP1 in one sitting. I wrote it in pieces over about four weeks, between Calculus 2 and Principles of Chemistry. Writing in pieces helped, because each class gave me a new step, like adding Downs or a second claim. It also hurt a little, because two ideas got mixed together in my first claim without me noticing."],
+      ["Why it matters for my future", "This draft looks very different from my final paper, and that is fine. A first draft is a place to start, not the finished answer. Anything I start, in school or outside it, can begin rough and get better as I learn more."]
+    ],
     reflect: ["This is my first claim with its evidence, and then the same claim worked through with a quote from Downs. Citing was the hardest constraint for me here. We only had a scanned PDF of Downs, and the example paper used a different edition, so my page numbers were wrong at first. I had to go back, check each quote, and fix them.", "I did not write MP1 in one long sitting. I wrote it in pieces over about four weeks, from the Kitchen homework on 13 September to my final draft on 8 October. I was also taking Calculus 2 and Principles of Chemistry, so short sessions in my dorm fit my week better. Writing in pieces helped, because each class gave me a new step, like adding Downs or a second claim. It also hurt a little. My first claim grew in pieces too, and two ideas got mixed together without me noticing."]
   },
   {
