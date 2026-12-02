@@ -19,6 +19,12 @@ window.ENC_BOOKS = [
     desc:   "My finished Major Project 1 essay, “Same Gym, Different Logo”: the logo, the crowd, and timing at the RWC.",
     accent: "moss",
     tags:   ["Decision Making & Production", "Variation across Contexts", "Writing Processes & Adaptation"],
+    sections: [
+      ["What it is", "My full workshop draft of Major Project 1: Composing Community, “Same Gym, Different Logo.” It has both claims, my evidence, my citations from Downs, and a “So What?” section."],
+      ["Writing Processes & Adaptation", "When I first pictured this paper, I saw it as my Data Collection Log answers, one after another. My first full draft on 27 September read like a worksheet, and it had only one claim, about kairos. As I drafted, I changed my mind. I gave the paper one title that names my argument and a heading for each claim, because the example paper showed me that readers need to know what is coming."],
+      ["Multiple Literacies & Goal Setting", "I used my own photos for four figures, and I credited a Reddit photo for the empty floor, because my photos did not show the whole floor. Taking my own photos was part of the requirements, but it also helped the reader understand my work better. I could point to a figure instead of only describing the gym in words."],
+      ["Why it matters for my future", "This paper started as notes and turned into a full report. Being able to take notes and later turn them into a clear, organized report will help me in the future, like when I write up a lab or an engineering project."]
+    ],
     reflect: ["This is my finished essay, \u201cSame Gym, Different Logo.\u201d I chose the RWC because I am there almost every day. I chose kairos and identification because my Data Collection Log had the most evidence for them. I had to support two claims, so I gave each claim its own heading. I chose to share personal moments, like meeting Huy and leaving early on a crowded Tuesday, because belonging is a feeling. I used my own photos for four figures, and I credited a Reddit photo for the empty floor, because my photos did not show the whole floor. The hard part was fitting Downs\u2019s quotes into my own sentences. It got easier once I explained, right after each quote, what it meant for me at the gym.", "When I first pictured this paper, I saw it as my Data Collection Log answers, one after another. My first full draft on 27 September read like a worksheet, and it had only one claim, about kairos. As I drafted, I changed my mind. I gave the paper one title that names my argument, and a heading for each claim, because the example paper showed me that readers need to know what is coming. When I turned it in, I felt confident and proud, because I was learning while I was writing it, not only after."]
   },
   {
@@ -128,7 +134,25 @@ window.ENC_BOOKS = [
   var here = location.pathname.split("/").pop() || "index.html";
   var me = books.filter(function (b) { return b.href === here; })[0];
   var top = document.querySelector("header");
-  if (me && me.reflect && top) {
+  if (me && me.sections && top) {
+    /* same layout as the MP2 tabs: no grey line, Project in the side block,
+       then one text box with a heading for each part */
+    var bio = top.querySelector(".bio");
+    if (bio) bio.parentNode.removeChild(bio);
+    var meta = top.querySelector(".metablock");
+    if (meta && !/Project/.test(meta.textContent)) {
+      meta.insertAdjacentHTML("afterbegin", "<dt>Project</dt><dd>Major Project 1</dd>");
+    }
+    var box = document.createElement("div");
+    box.className = "wrap";
+    box.innerHTML = '<section class="textbox" style="max-width:none;margin-top:clamp(1.5rem,4vw,2.5rem);margin-bottom:1.5rem">' +
+      me.sections.map(function (s, i) {
+        return '<h3' + (i ? ' style="margin-top:1.75rem"' : '') + '>' + esc(s[0]) + '</h3>' +
+               '<p>' + esc(s[1]) + '</p>';
+      }).join('') +
+      '</section>';
+    top.parentNode.insertBefore(box, top.nextSibling);
+  } else if (me && me.reflect && top) {
     var wrap = document.createElement("div");
     wrap.className = "wrap reflect";
     wrap.innerHTML = '<section class="reflectbox" style="margin-bottom:1.5rem">' +
