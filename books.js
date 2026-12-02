@@ -14,9 +14,9 @@
 window.ENC_BOOKS = [
   {
     href:   "final.html",
-    title:  "Major Project 1: Final Draft",
+    title:  "Major Project 1: Full Workshop Draft",
     blurb:  "Same Gym, Different Logo",
-    desc:   "My finished Major Project 1 essay, “Same Gym, Different Logo”: the logo, the crowd, and timing at the RWC.",
+    desc:   "My complete Major Project 1 workshop draft, “Same Gym, Different Logo”: the logo, the crowd, and timing at the RWC.",
     accent: "moss",
     tags:   ["Decision Making & Production", "Variation across Contexts", "Writing Processes & Adaptation"],
     sections: [
